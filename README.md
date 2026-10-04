@@ -11,7 +11,7 @@ Software Engineer
 *   🔗 Check out my [portfolio](https://portifolio-lucas-ribeiro.vercel.app/)
 
 ### Skills:
-[![My Skills](https://skillicons.dev/icons?i=react,next,typescript,supabase,redux,vite,tailwind,html,css,prisma,nestjs,nodejs,go,docker,vercel)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=react,next,typescript,supabase,redux,vite,tailwind,html,css,prisma,nestjs,python,nodejs,go,docker,vercel)](https://skillicons.dev)
 
 ### Socials:
 
