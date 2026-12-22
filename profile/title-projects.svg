@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 50" width="880" height="50" role="img"><title>04 Projects</title>
+<rect x="0.5" y="0.5" width="879" height="49" rx="12" fill="#101013" stroke="#27272a"/>
+<rect y="12" width="4" height="26" rx="2" fill="#10b981"/><text x="22" y="31" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" font-weight="700" fill="#10b981" text-anchor="start">04</text>
+<text x="54" y="31" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15"><tspan fill="#34d399">lucas@recife</tspan><tspan fill="#8b8b96">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#8b8b96">$ </tspan><tspan fill="#f4f4f5" font-weight="700">ls ~/projects --featured</tspan><tspan fill="#10b981"> ▍<animate attributeName="fill-opacity" values="1;0" calcMode="discrete" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+<text x="858" y="30" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="400" fill="#8b8b96" text-anchor="end" letter-spacing="2">PROJECTS</text>
+</svg>

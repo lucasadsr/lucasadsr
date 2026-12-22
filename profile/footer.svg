@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img"><title>Thanks for stopping by</title>
+<defs><linearGradient id="w"><stop stop-color="#10b981"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<path d="M0 62C200 36 400 88 600 62S1000 36 1200 62V120H0Z" fill="url(#w)" fill-opacity="0.18"><animate attributeName="d" values="M0 62C200 36 400 88 600 62S1000 36 1200 62V120H0Z;M0 62C200 88 400 36 600 62S1000 88 1200 62V120H0Z;M0 62C200 36 400 88 600 62S1000 36 1200 62V120H0Z" dur="10s" repeatCount="indefinite"/></path><path d="M0 84C200 66 400 102 600 84S1000 66 1200 84V120H0Z" fill="url(#w)" fill-opacity="0.35"><animate attributeName="d" values="M0 84C200 66 400 102 600 84S1000 66 1200 84V120H0Z;M0 84C200 102 400 66 600 84S1000 102 1200 84V120H0Z;M0 84C200 66 400 102 600 84S1000 66 1200 84V120H0Z" dur="7s" repeatCount="indefinite"/></path>
+<text x="600" y="26" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="14" fill="#8b8b96"><tspan fill="#10b981">$</tspan> exit 0 · thanks for stopping by</text>
+</svg>
